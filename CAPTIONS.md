@@ -9,7 +9,7 @@ invertir en tu futuro — siempre anclado a un proyecto real en venta o a la zon
 
 ---
 
-## 250 POSTS
+## 253 POSTS
 ### `01-villafranca.jpg`
 El esfuerzo de hoy es el hogar de mañana. 🏡
 MH Villafranca: 34 viviendas unifamiliares con piscina, pádel y jardín privado en la Ribera de Navarra. A 35 min de Pamplona.
@@ -1810,6 +1810,27 @@ Haro y los pueblos de su entorno, como Briones, quedan ahora a un trayecto gratu
 Más información en el link de la bio.
 
 #ManzanosHabitat #Haro #Briones #RiojaAlta #LaRioja #Movilidad #Vivienda #Inmobiliaria
+
+### `243-seguro-impago-alquiler.jpg`
+Si compras para alquilar, haz bien las cuentas. 🔑
+Desde el 8 de octubre de 2026 la ley prohíbe pedir al inquilino el seguro de impago: ahora lo paga el propietario. Te contamos cuánto cuesta, qué cubre y cómo cambia la rentabilidad en la Ribera.
+Más información en el link de la bio.
+
+#ManzanosHabitat #Inversion #Alquiler #Navarra #LaRioja #Rentabilidad #Vivienda #Inmobiliaria
+
+### `244-reforma-bolsa-alquiler-navarra.jpg`
+¿Estrenas casa y te queda el piso de siempre? 🛠️
+Navarra amplía a 400.000 € las ayudas para reformar pisos vacíos y cederlos a su bolsa de alquiler, con hasta 15.000 € por vivienda. Así salen las cuentas.
+Más información en el link de la bio.
+
+#ManzanosHabitat #Navarra #Reformas #Alquiler #ObraNueva #Vivienda #Inversion #Inmobiliaria
+
+### `245-iva-reformas-diciembre.jpg`
+El 1 de diciembre cambia el IVA de tu casa. 📅
+Reformas al 10% solo si pagas por banco, VPO al 4% y nuevas reglas para los pisos de corta estancia. Las claves en Navarra y La Rioja, con cuentas.
+Más información en el link de la bio.
+
+#ManzanosHabitat #Navarra #LaRioja #Reformas #Fiscalidad #Vivienda #ObraNueva #Inmobiliaria
 
 ## 333 STORIES
 ### `01-villafranca-story.jpg`
