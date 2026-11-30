@@ -9,7 +9,7 @@ invertir en tu futuro — siempre anclado a un proyecto real en venta o a la zon
 
 ---
 
-## 253 POSTS
+## 257 POSTS
 ### `01-villafranca.jpg`
 El esfuerzo de hoy es el hogar de mañana. 🏡
 MH Villafranca: 34 viviendas unifamiliares con piscina, pádel y jardín privado en la Ribera de Navarra. A 35 min de Pamplona.
@@ -1831,6 +1831,34 @@ Reformas al 10% solo si pagas por banco, VPO al 4% y nuevas reglas para los piso
 Más información en el link de la bio.
 
 #ManzanosHabitat #Navarra #LaRioja #Reformas #Fiscalidad #Vivienda #ObraNueva #Inmobiliaria
+
+### `247-sareb-ezcaray.jpg`
+¿Comprar un piso de Sareb en La Rioja? 🏔️
+Antes de reservar conviene revisar el estado de la vivienda, los impuestos y las garantías. Seis comprobaciones, con el caso de Ezcaray como ejemplo.
+Más información en el link de la bio.
+
+#ManzanosHabitat #LaRioja #Ezcaray #Vivienda #Inmobiliaria #ComprarCasa #GuiaDeCompra
+
+### `248-casa-tradicional-ezcaray.jpg`
+Antes de firmar, los papeles. 📋
+Nota simple actualizada, certificado de deudas de la comunidad y licencia de primera ocupación: tres documentos que conviene pedir cuando una vivienda lleva tiempo cerrada.
+Más información en el link de la bio.
+
+#ManzanosHabitat #LaRioja #Ezcaray #Vivienda #ComprarCasa #GuiaDeCompra #Inmobiliaria
+
+### `249-falso-alquiler-tudela.jpg`
+Visita la vivienda antes de pagar. 🔑
+Fotos, prisas y una transferencia para reservar son señales de alerta. Seis comprobaciones para evitar un falso alquiler en Tudela y la Ribera.
+Más información en el link de la bio.
+
+#ManzanosHabitat #Tudela #Navarra #RiberaDeNavarra #Alquiler #Consejos #Vivienda
+
+### `251-alquiler-zona-tensionada.jpg`
+¿Compras para alquilar en Tudela o San Adrián? 🏛️
+Navarra ha revisado 92 contratos en zona tensionada y, de los 40 expedientes resueltos, 13 terminaron con rebaja de la renta. Conviene saber el límite antes de hacer números.
+Más información en el link de la bio.
+
+#ManzanosHabitat #Navarra #Tudela #SanAdrian #Alquiler #Inversion #Vivienda #Inmobiliaria
 
 ## 333 STORIES
 ### `01-villafranca-story.jpg`
