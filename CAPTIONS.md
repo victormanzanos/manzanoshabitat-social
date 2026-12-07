@@ -9,7 +9,7 @@ invertir en tu futuro — siempre anclado a un proyecto real en venta o a la zon
 
 ---
 
-## 257 POSTS
+## 261 POSTS
 ### `01-villafranca.jpg`
 El esfuerzo de hoy es el hogar de mañana. 🏡
 MH Villafranca: 34 viviendas unifamiliares con piscina, pádel y jardín privado en la Ribera de Navarra. A 35 min de Pamplona.
@@ -1859,6 +1859,35 @@ Navarra ha revisado 92 contratos en zona tensionada y, de los 40 expedientes res
 Más información en el link de la bio.
 
 #ManzanosHabitat #Navarra #Tudela #SanAdrian #Alquiler #Inversion #Vivienda #Inmobiliaria
+
+### `252-azagra-empleo-hipoteca.jpg`
+Contrato indefinido en Azagra, ¿y la hipoteca? 🏦
+El preacuerdo de Virto prevé 100 contratos indefinidos en enero de 2027. Ayuda, pero el banco también mira ingresos del año completo, ahorro y deudas.
+📷 Jesús M. Azanza, Wikimedia Commons, CC BY-SA 4.0 (recortada, con marca).
+Más información en el link de la bio.
+
+#ManzanosHabitat #Azagra #Navarra #RiberaDeNavarra #Hipoteca #Vivienda #ObraNueva #Inmobiliaria
+
+### `254-precios-noviembre.jpg`
+Dos vecinas del Ebro, dos ritmos. 📊
+Según Idealista, en noviembre la vivienda usada subió un 12,2% interanual en Navarra y un 4,9% en La Rioja (precios de oferta).
+Más información en el link de la bio.
+
+#ManzanosHabitat #Navarra #LaRioja #Logroño #MercadoInmobiliario #Vivienda #Inmobiliaria
+
+### `255-hipotecas-navarra.jpg`
+Navarra firmó 720 hipotecas sobre vivienda en septiembre. ✍️
+El importe medio fue de 163.828 €. Antes de pedir la tuya, haz números con calma: cuota, entrada y gastos.
+Más información en el link de la bio.
+
+#ManzanosHabitat #Navarra #Hipoteca #ComprarCasa #Vivienda #ObraNueva #Inmobiliaria
+
+### `256-haro-calle-acera.jpg`
+La calle también se compra. 🍂
+Haro prevé una nueva acera de hasta 4,7 metros, árboles y canalizaciones en la calle Bretón de los Herreros. Antes de elegir casa, conviene pasear su entorno.
+Más información en el link de la bio.
+
+#ManzanosHabitat #Haro #LaRioja #RiojaAlta #Vivienda #ComprarCasa #Inmobiliaria
 
 ## 333 STORIES
 ### `01-villafranca-story.jpg`
