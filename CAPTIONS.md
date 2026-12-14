@@ -9,7 +9,7 @@ invertir en tu futuro — siempre anclado a un proyecto real en venta o a la zon
 
 ---
 
-## 261 POSTS
+## 264 POSTS
 ### `01-villafranca.jpg`
 El esfuerzo de hoy es el hogar de mañana. 🏡
 MH Villafranca: 34 viviendas unifamiliares con piscina, pádel y jardín privado en la Ribera de Navarra. A 35 min de Pamplona.
@@ -1888,6 +1888,27 @@ Haro prevé una nueva acera de hasta 4,7 metros, árboles y canalizaciones en la
 Más información en el link de la bio.
 
 #ManzanosHabitat #Haro #LaRioja #RiojaAlta #Vivienda #ComprarCasa #Inmobiliaria
+
+### `257-villafranca-navarra-torre.jpg`
+Los pueblos con historia también son lugares para empezar de nuevo. 🏡
+Villafranca combina el pulso de la Ribera de Navarra con una vida de pueblo cercana, tranquila y bien conectada. Un buen sitio para construir hogar y patrimonio.
+Más información en el link de la bio.
+
+#ManzanosHabitat #Navarra #Villafranca #ObraNueva #Inmobiliaria #Vivienda #LaRibera
+
+### `260-calahorra-vista-casco.jpg`
+Calahorra, con su casco histórico y su catedral al fondo. 🏛️
+Elegir dónde vivir es elegir cómo se vive: servicios, historia y una ciudad que se disfruta a pie. Una razón más para mirar con calma antes de decidir.
+Más información en el link de la bio.
+
+#ManzanosHabitat #Calahorra #LaRioja #ObraNueva #Inmobiliaria #Vivienda #ComprarCasa
+
+### `261-calahorra-plaza-toros.jpg`
+La ciudad también se mide por sus espacios de encuentro. ✨
+Calahorra cuida su centro y sus lugares emblemáticos, y eso se nota en el día a día de quien vive aquí. Un entorno con carácter para invertir en tu futuro.
+Más información en el link de la bio.
+
+#ManzanosHabitat #Calahorra #LaRioja #Vivienda #Inmobiliaria #ObraNueva #InvertirEnVivienda
 
 ## 333 STORIES
 ### `01-villafranca-story.jpg`
